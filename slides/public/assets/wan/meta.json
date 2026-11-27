@@ -1,0 +1,42 @@
+{
+ "model": "Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
+ "prompt": "Seagulls flying around the Galata Tower in Istanbul at golden hour, slow cinematic drone shot orbiting the tower, warm sunlight, the Bosphorus in the background, highly detailed",
+ "size": [
+  480,
+  832
+ ],
+ "frames": 81,
+ "fps": 16,
+ "steps": 40,
+ "cfg": 5.0,
+ "seed": 7,
+ "seconds": 417.6,
+ "seconds_note": "denoising only (GPU)",
+ "mode": "full GPU",
+ "latent_shape": [
+  1,
+  16,
+  21,
+  60,
+  104
+ ],
+ "patch": [
+  1,
+  2,
+  2
+ ],
+ "tokens": 32760,
+ "formula_tokens": 32760,
+ "transformer_params": 1418996800,
+ "layers": 30,
+ "heads": 12,
+ "head_dim": 128,
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "latent_out": [
+  1,
+  16,
+  21,
+  60,
+  104
+ ]
+}

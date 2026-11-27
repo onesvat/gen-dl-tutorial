@@ -1,0 +1,16 @@
+{
+ "script": "ddpm_2d.py",
+ "args": [],
+ "wall_s": 313.0,
+ "host_peak_rss_gb": 1.21,
+ "device": "NVIDIA GeForce RTX 3090",
+ "torch": "2.14.1+cu130",
+ "cuda": "13.0",
+ "python": "3.12.13",
+ "date": "2026-11-26",
+ "gpu_total_gb": 23.6,
+ "torch_peak_allocated_gb": 0.02,
+ "torch_peak_reserved_gb": 0.03,
+ "device_peak_used_gb": 0.26,
+ "driver": "580.196.07"
+}

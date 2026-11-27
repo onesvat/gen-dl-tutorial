@@ -1,0 +1,17 @@
+{
+ "script": "lumina_assets.py",
+ "args": [],
+ "wall_s": 132.6,
+ "host_peak_rss_gb": 20.6,
+ "device": "NVIDIA GeForce RTX 3090",
+ "torch": "2.14.1+cu130",
+ "cuda": "13.0",
+ "python": "3.12.13",
+ "date": "2026-11-27",
+ "gpu_total_gb": 23.6,
+ "torch_peak_allocated_gb": 12.3,
+ "torch_peak_reserved_gb": 14.83,
+ "device_peak_used_gb": 16.43,
+ "used_by_others_at_start_gb": 3.03,
+ "driver": "580.196.07"
+}

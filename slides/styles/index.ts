@@ -1,0 +1,6 @@
+import '@fontsource-variable/space-grotesk'
+import '@fontsource/ibm-plex-sans/400.css'
+import '@fontsource/ibm-plex-sans/400-italic.css'
+import '@fontsource/ibm-plex-sans/600.css'
+import '@fontsource-variable/jetbrains-mono'
+import './theme.css'

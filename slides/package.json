@@ -1,0 +1,32 @@
+{
+  "name": "gen-dl-tutorial-slides",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev --open",
+    "dev:en": "slidev slides.en.md --open --port 3031",
+    "build": "slidev build",
+    "build:en": "slidev build slides.en.md --base /en/ --out dist/en",
+    "export": "slidev export",
+    "export:en": "slidev export slides.en.md --output slides.en.pdf --timeout 60000",
+    "check": "node scripts/check.mjs",
+    "check:en": "node scripts/check.mjs http://localhost:3031"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "5.3.0",
+    "@fontsource-variable/space-grotesk": "5.3.0",
+    "@fontsource/ibm-plex-sans": "5.3.0",
+    "@slidev/cli": "53.0.0",
+    "@slidev/theme-default": "0.25.0",
+    "vue": "3.5.44"
+  },
+  "pnpm": {
+    "overrides": {
+      "@comark/markdown-it>markdown-it": "14.3.2"
+    }
+  },
+  "devDependencies": {
+    "playwright-chromium": "^1.64.1",
+    "tsx": "4.23.15"
+  }
+}

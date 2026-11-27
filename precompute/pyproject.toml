@@ -1,0 +1,18 @@
+[project]
+name = "gen-dl-tutorial-precompute"
+version = "0.1.0"
+description = "GPU scripts that produce the pretrained weights and real-model images used by the slides"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.15.0",
+    "diffusers>=0.41.0",
+    "ftfy>=6.3.1",
+    "huggingface-hub[hf-xet]>=1.33.0",
+    "numpy>=2.5.4",
+    "pillow>=12.3.0",
+    "scipy>=1.18.1",
+    "sentencepiece>=0.2.2",
+    "torch>=2.14.1",
+    "torchvision>=0.29.1",
+    "transformers>=5.19.0",
+]

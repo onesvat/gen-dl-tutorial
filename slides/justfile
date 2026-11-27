@@ -1,0 +1,44 @@
+# Slide commands (run from slides/)
+# Two decks share the same components: slides.md (Turkish, default) and slides.en.md (English).
+
+# Live dev server with hot reload: http://localhost:3030
+dev:
+    pnpm exec slidev --open
+
+# English deck dev server: http://localhost:3031 (runs next to `just dev`)
+dev-en:
+    pnpm exec slidev slides.en.md --open --port 3031
+
+# Static build into dist/ (BASE sets the public path, e.g. /gen-dl-tutorial/ for GitHub Pages)
+# This empties dist/ (including dist/en), so run `just build-en` afterwards or use `just build-all`.
+build BASE="/":
+    pnpm exec slidev build --base {{BASE}}
+
+# English static build into dist/en (BASE is the public path of the English deck, e.g. /gen-dl-tutorial/en/)
+build-en BASE="/en/":
+    pnpm exec slidev build slides.en.md --base {{BASE}} --out dist/en
+
+# Both decks: Turkish at dist/, English at dist/en (BASE is the Turkish deck's public path)
+build-all BASE="/":
+    just build {{BASE}}
+    just build-en {{BASE}}en/
+
+# PDF export (needs playwright-chromium: pnpm exec playwright install chromium)
+pdf:
+    pnpm exec slidev export --output slides.pdf --timeout 60000
+
+# English PDF export
+pdf-en:
+    pnpm exec slidev export slides.en.md --output slides.en.pdf --timeout 60000
+
+# Serve dist/ offline: http://localhost:4317 (English deck at /en/)
+serve:
+    python3 scripts/serve.py
+
+# Visit every slide of a running server and report KaTeX/overflow/console errors
+check URL="http://localhost:3030":
+    node scripts/check.mjs {{URL}}
+
+# Same for the English dev server
+check-en URL="http://localhost:3031":
+    node scripts/check.mjs {{URL}}

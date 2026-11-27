@@ -1,0 +1,1 @@
+{"source": "foto.jpg", "pixels": 786432, "latent": [4, 64, 64], "values": 16384, "psnr": 22.09, "channels": [{"mean": 0.622, "std": 0.765}, {"mean": 0.079, "std": 0.604}, {"mean": 0.139, "std": 0.737}, {"mean": 0.145, "std": 0.489}], "flux": {"latent": [16, 64, 64], "values": 65536, "psnr": 30.94}}

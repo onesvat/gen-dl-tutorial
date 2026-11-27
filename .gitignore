@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.slidev/
+.venv/
+__pycache__/
+*.py[oc]
+precompute/data/
+.DS_Store
+.env
+*.raw
