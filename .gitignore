@@ -8,3 +8,5 @@ precompute/data/
 .DS_Store
 .env
 *.raw
+
+docs/.vitepress/cache/
