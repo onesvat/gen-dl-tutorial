@@ -1,4 +1,4 @@
-name: Deploy slides to GitHub Pages
+name: Deploy slides and docs to GitHub Pages
 
 on:
   push:
@@ -29,7 +29,9 @@ jobs:
         with:
           node-version: 22
           cache: pnpm
-          cache-dependency-path: slides/pnpm-lock.yaml
+          cache-dependency-path: |
+            slides/pnpm-lock.yaml
+            docs/pnpm-lock.yaml
       - run: pnpm install --frozen-lockfile
       # Turkish deck at /<repo>/, English deck at /<repo>/en/. Turkish first: slidev build empties its --out dir.
       - run: pnpm exec slidev build --base /${{ github.event.repository.name }}/
@@ -39,6 +41,15 @@ jobs:
           cp slides.pdf dist/slides.pdf
           cp slides.en.pdf dist/slides.en.pdf
           sed 's|__BASE__|/${{ github.event.repository.name }}/|' scripts/pages-404.html > dist/404.html
+      # Documentation at /<repo>/docs/; its demos load assets from the deck at /<repo>/assets/.
+      - name: Build documentation
+        working-directory: docs
+        env:
+          DECK_BASE: /${{ github.event.repository.name }}/
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm build
+          cp -r .vitepress/dist ../slides/dist/docs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: slides/dist

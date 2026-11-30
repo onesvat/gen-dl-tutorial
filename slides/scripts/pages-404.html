@@ -5,11 +5,12 @@
 <title>Loading…</title>
 <script>
   // GitHub Pages serves this file for every unknown path, e.g. a reload on /<base>/12 or /<base>/en/12.
-  // Load the matching deck's index.html in place so its router opens the requested slide.
+  // Under /<base>/docs/ show the documentation's own 404 page; otherwise load the matching deck's index.html in place so its router opens the requested slide.
   // __BASE__ is replaced at build time (see .github/workflows/pages.yml).
   var base = '__BASE__'
   var en = location.pathname.indexOf(base + 'en/') === 0 || location.pathname === base + 'en'
-  fetch(base + (en ? 'en/' : '') + 'index.html')
+  var docs = location.pathname.indexOf(base + 'docs/') === 0
+  fetch(base + (docs ? 'docs/404.html' : (en ? 'en/' : '') + 'index.html'))
     .then(function (r) { return r.text() })
     .then(function (html) { document.open(); document.write(html); document.close() })
     .catch(function () {
