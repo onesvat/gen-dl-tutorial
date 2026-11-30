@@ -1,0 +1,80 @@
+# Glossary
+
+Concise definitions of key terms used across the guide, with links to the chapter where each concept is introduced in detail.
+
+- **3D causal autoencoder:** Spatio-temporal VAE compressing video in both space (e.g. $8\times$) and time (e.g. $4\times$) causally so single images act as 1-frame videos ([Chapter 18](18-video-systems.md)).
+- **Activation function:** Pointwise nonlinearity (ReLU, SiLU, GELU, tanh, sigmoid) placed between linear layers so deep networks represent nonlinear functions ([Chapter 4](04-neural-networks.md)).
+- **adaLN-Zero:** Adaptive LayerNorm conditioning in DiT that regresses scale, shift, and zero-initialised residual gates $(\gamma, \beta, \alpha)$ from timestep/class embeddings so every block starts as an identity map ([Chapter 14](14-dit.md)).
+- **Adam:** Adaptive first-order optimiser combining momentum with per-parameter squared-gradient scaling ([Chapter 4](04-neural-networks.md)).
+- **Adversarial loss:** Training signal derived from fooling a learned discriminator; core to GANs and widely used to sharpen VAE decoders and few-step distilled diffusion models ([Chapter 8](08-gan.md), [Chapter 13](13-latent-diffusion.md), [Chapter 16](16-straight-paths.md)).
+- **Attention:** Content-based weighted averaging over a sequence of tokens via $\mathrm{softmax}(QK^\top / \sqrt{d_k})V$; comes in self-attention and cross-attention forms ([Chapter 5](05-architectures.md)).
+- **Autoencoder:** Encoder–decoder pair $(E, D)$ compressing high-dimensional inputs into a compact latent representation and reconstructing them ([Chapter 9](09-vae.md), [Chapter 13](13-latent-diffusion.md)).
+- **Autoregressive model:** Explicit-density model factoring $p_\theta(x) = \prod_i p_\theta(x_i \mid x_{<i})$ sequentially ([Chapter 7](07-families.md), [Chapter 20](20-discrete-visual.md)).
+- **Backpropagation:** Reverse-mode automatic differentiation computing all parameter gradients in roughly twice the cost of a forward pass ([Chapter 4](04-neural-networks.md)).
+- **Bayes' theorem:** Rule relating posterior to likelihood and prior: $p(z \mid x) \propto p(x \mid z)\,p(z)$ ([Chapter 2](02-probability.md)).
+- **Brownian motion (Wiener process):** Continuous-time Gaussian random walk whose increments over duration $h$ have variance $h\,\mathbf{I}$ ([Chapter 6](06-ode-sde.md)).
+- **Change of variables:** Exact density formula for an invertible transformation involving the Jacobian determinant; basis of normalising flows ([Chapter 2](02-probability.md), [Chapter 7](07-families.md)).
+- **Classifier-free guidance (CFG):** Inference-time extrapolation $\tilde{\varepsilon} = \varepsilon_\varnothing + w(\varepsilon_c - \varepsilon_\varnothing)$ using a single conditionally/unconditionally trained network to boost prompt fidelity ([Chapter 12](12-guidance.md)).
+- **CLIP:** Contrastively pretrained image–text encoder pair mapping matching images and captions to nearby embeddings ([Chapter 13](13-latent-diffusion.md), [Chapter 17](17-image-systems.md)).
+- **Conditional expectation:** $\mathbb{E}[Y \mid X = x]$, the exact minimiser of mean squared error ([Chapter 2](02-probability.md)).
+- **Consistency model:** Few-step or 1-step generator trained so every point along an ODE trajectory maps to the same clean endpoint ([Chapter 16](16-straight-paths.md)).
+- **Continuity equation:** Partial differential equation $\partial_t p_t + \nabla \cdot (p_t v) = 0$ governing how a velocity field transports probability density ([Chapter 6](06-ode-sde.md)).
+- **ControlNet:** Trainable encoder copy attached to a frozen diffusion model via zero-initialised $1 \times 1$ convolutions to inject pixel-aligned spatial controls such as edges, depth, or pose ([Chapter 21](21-editing-control.md)).
+- **Convolution:** Spatial layer sliding shared $k \times k$ weight kernels across an image, encoding locality and translation equivariance ([Chapter 5](05-architectures.md)).
+- **Coupling:** Joint distribution $\pi(x_0, x_1)$ with given marginals; replacing independent coupling with mini-batch OT or reflow straightens flow-matching paths ([Chapter 3](03-information.md), [Chapter 16](16-straight-paths.md)).
+- **Cross-attention:** Attention where queries come from one sequence (image latents) and keys/values from another (text prompt tokens) ([Chapter 5](05-architectures.md), [Chapter 13](13-latent-diffusion.md)).
+- **Cross-entropy:** Expected code length $H(p, q) = \mathbb{E}_p[-\log q]$ when encoding samples from $p$ using $q$ ([Chapter 3](03-information.md)).
+- **DDIM:** Deterministic non-Markovian diffusion sampler equivalent to Euler integration of the probability flow ODE ([Chapter 11](11-score-sde.md)).
+- **DDPM:** Denoising Diffusion Probabilistic Model trained via simple MSE noise prediction to reverse a Gaussian noising chain ([Chapter 10](10-ddpm.md)).
+- **Denoising score matching:** Training theorem proving that regressing onto tractable conditional Gaussian scores learns the true noisy marginal score ([Chapter 11](11-score-sde.md)).
+- **Diffusion-DPO:** Offline preference alignment loss widening the denoising-error margin between preferred and dispreferred images relative to a reference model ([Chapter 23](23-alignment.md)).
+- **Diffusion Forcing:** Training video/sequence models with independent per-frame noise levels to support sliding-window long-horizon rollout ([Chapter 18](18-video-systems.md)).
+- **Diffusion Transformer (DiT):** Scalable Transformer backbone operating on patchified VAE latents with adaLN-Zero conditioning ([Chapter 14](14-dit.md)).
+- **Discriminator:** Network in a GAN trained to distinguish real data samples from generated ones ([Chapter 8](08-gan.md)).
+- **Distillation:** Compressing a slow multi-step teacher model into a fast 1–4 step student (progressive, consistency, adversarial, DMD) ([Chapter 16](16-straight-paths.md)).
+- **DreamBooth:** Subject personalisation via rare-token fine-tuning paired with a class prior-preservation loss ([Chapter 22](22-personalization.md)).
+- **ELBO (Evidence Lower Bound):** Tractable lower bound on $\log p_\theta(x)$ equal to reconstruction minus KL divergence; used to derive VAEs and DDPM ([Chapter 9](09-vae.md), [Chapter 10](10-ddpm.md)).
+- **EMA (Exponential Moving Average):** Running weighted average of model parameters used at inference to smooth SGD noise and boost sample quality ([Chapter 4](04-neural-networks.md)).
+- **Entropy:** Expected surprise $H(p) = \mathbb{E}_p[-\log p]$ of a probability distribution ([Chapter 3](03-information.md)).
+- **Euler's method:** First-order ODE solver stepping $x_{k+1} = x_k + h\,v(x_k, t_k)$; exact in one step along straight constant-velocity paths ([Chapter 6](06-ode-sde.md)).
+- **FID (Fréchet Inception Distance):** Wasserstein-2 distance between Gaussians fitted to Inception-v3 features of real and generated images; lower is better ([Chapter 7](07-families.md)).
+- **Flow matching:** Simulation-free framework training a neural velocity field $v_\theta(x, t)$ directly on straight conditional paths $x_t = (1 - t)x_0 + t x_1$ ([Chapter 15](15-flow-matching.md)).
+- **Forward vs. reverse KL:** Forward KL $D_{\mathrm{KL}}(p \| q)$ is mass-covering (can blur); reverse KL $D_{\mathrm{KL}}(q \| p)$ is mode-seeking (can drop modes) ([Chapter 3](03-information.md)).
+- **FVD (Fréchet Video Distance):** Video counterpart of FID computed on pretrained I3D video features ([Chapter 18](18-video-systems.md)).
+- **GAN (Generative Adversarial Network):** Implicit single-step generator trained through a minimax game against a discriminator ([Chapter 8](08-gan.md)).
+- **Heun's method:** Second-order predictor–corrector ODE solver averaging velocities at both ends of each step ([Chapter 6](06-ode-sde.md), [Chapter 11](11-score-sde.md)).
+- **Inversion:** Integrating a deterministic ODE forward ($x_0 \to x_T$) to recover the initial noise corresponding to a real image for editing or watermark detection ([Chapter 11](11-score-sde.md), [Chapter 21](21-editing-control.md), [Chapter 26](26-safety-provenance.md)).
+- **Jensen–Shannon (JS) divergence:** Symmetric bounded divergence minimised by an idealised GAN; saturates at $\ln 2$ on disjoint supports ([Chapter 3](03-information.md), [Chapter 8](08-gan.md)).
+- **KL divergence:** Asymmetric discrepancy $D_{\mathrm{KL}}(p \| q) = \mathbb{E}_p[\log(p/q)] \ge 0$ measuring excess surprise ([Chapter 3](03-information.md)).
+- **Langevin dynamics:** Stochastic sampling algorithm stepping along the score $\nabla_x \log p(x)$ plus calibrated Gaussian noise ([Chapter 11](11-score-sde.md)).
+- **Latent diffusion:** Running diffusion inside a frozen perceptual autoencoder's compressed spatial latent space rather than raw pixels ([Chapter 13](13-latent-diffusion.md)).
+- **LayerNorm:** Feature-wise normalisation zero-centring and unit-scaling each token vector before learnable affine scale/shift ([Chapter 4](04-neural-networks.md)).
+- **LoRA (Low-Rank Adaptation):** Parameter-efficient fine-tuning adding $W_0 + \frac{\alpha}{r}BA$ with $B = 0$ at initialisation ([Chapter 22](22-personalization.md)).
+- **LPIPS:** Learned Perceptual Image Patch Similarity comparing deep CNN activations to approximate human visual distance ([Chapter 7](07-families.md), [Chapter 13](13-latent-diffusion.md)).
+- **Manifold hypothesis:** Observation that natural data occupies a thin low-dimensional surface inside high-dimensional ambient space ([Chapter 1](01-introduction.md)).
+- **MaskGIT:** Bidirectional Transformer generating discrete VQGAN tokens in 8–16 parallel confidence-based unmasking steps ([Chapter 20](20-discrete-visual.md)).
+- **MMDiT:** Multimodal Diffusion Transformer running joint self-attention over concatenated text and image tokens with modality-specific weights ([Chapter 14](14-dit.md)).
+- **Mode collapse:** GAN failure mode where the generator produces only a narrow subset of the true data modes ([Chapter 8](08-gan.md)).
+- **NeRF (Neural Radiance Field):** Implicit 3D scene representation rendered via differentiable volume integration ([Chapter 24](24-3d-world-models.md)).
+- **NFE (Number of Function Evaluations):** Count of neural network forward passes required to generate one sample ([Chapter 6](06-ode-sde.md)).
+- **Noise schedule:** Sequence $\beta_t$ (or $\bar{\alpha}_t$) controlling signal decay rate across diffusion timesteps ([Chapter 10](10-ddpm.md)).
+- **Normalising flow:** Invertible generative model with tractable Jacobian determinant enabling exact log-likelihood and single-pass sampling ([Chapter 7](07-families.md)).
+- **Ornstein–Uhlenbeck (OU) process:** Linear mean-reverting SDE converging to $\mathcal{N}(0, \mathbf{I})$ from any initial distribution; continuous-time limit of VP diffusion ([Chapter 6](06-ode-sde.md), [Chapter 10](10-ddpm.md)).
+- **Patchify:** Splitting a 2D image or 3D latent into non-overlapping $p \times p$ (or $p_t \times p_h \times p_w$) patches projected to Transformer tokens ([Chapter 5](05-architectures.md), [Chapter 14](14-dit.md), [Chapter 18](18-video-systems.md)).
+- **Precision and recall:** Pair of manifold-based metrics decoupling sample fidelity (precision) from mode coverage (recall) ([Chapter 7](07-families.md)).
+- **Probability flow ODE:** Deterministic ODE $\dot{x} = f - \frac{g^2}{2}\nabla_x \log p_t$ sharing exact marginal densities with a forward SDE ([Chapter 6](06-ode-sde.md), [Chapter 11](11-score-sde.md)).
+- **PSNR:** Peak Signal-to-Noise Ratio $10\log_{10}(1/\mathrm{MSE})$ in decibels; $+3\text{ dB}$ halves MSE ([Chapter 13](13-latent-diffusion.md)).
+- **Reflow:** Retraining a flow-matching model on its own ODE-generated $(x_0, \Phi(x_0))$ pairs to straighten marginal trajectories ([Chapter 16](16-straight-paths.md)).
+- **Reparameterisation trick:** Writing $z = \mu_\phi + \sigma_\phi \odot \varepsilon$ so gradients backpropagate through stochastic sampling with low variance ([Chapter 9](09-vae.md)).
+- **RoPE (Rotary Position Embedding):** Positional encoding rotating query/key coordinate pairs by position-dependent angles so attention depends on relative offsets ([Chapter 14](14-dit.md), [Chapter 18](18-video-systems.md)).
+- **Score Distillation Sampling (SDS):** Optimising a differentiable 3D scene using a frozen 2D diffusion model's noise residual without backpropagating through the U-Net Jacobian ([Chapter 24](24-3d-world-models.md)).
+- **Score function:** Data-space gradient of log-density, $\nabla_x \log p(x)$, independent of the normalising constant ([Chapter 7](07-families.md), [Chapter 11](11-score-sde.md)).
+- **SDEdit:** Training-free image editing by partially noising an input to $t_0$ and denoising with a target prompt ([Chapter 21](21-editing-control.md)).
+- **Sinusoidal embedding:** Multi-frequency sine/cosine encoding mapping scalar timesteps or spatial positions to smooth vectors ([Chapter 5](05-architectures.md)).
+- **Time shift:** Warping the flow-matching noise grid $\sigma' = s\sigma/(1 + (s-1)\sigma)$ to allocate more steps near high noise at high resolution ([Chapter 16](16-straight-paths.md)).
+- **Tweedie's formula:** Exact identity linking noisy conditional expectation $\mathbb{E}[x_0 \mid x_t]$, score $\nabla_x \log p_t$, and noise $\mathbb{E}[\varepsilon \mid x_t]$ ([Chapter 11](11-score-sde.md)).
+- **U-Net:** Symmetric convolutional encoder–decoder with skip connections restoring full spatial resolution; classic diffusion backbone ([Chapter 5](05-architectures.md)).
+- **VAE (Variational Autoencoder):** Latent-variable model trained via ELBO pairing an amortised encoder $q_\phi(z \mid x)$ with a decoder $p_\theta(x \mid z)$ ([Chapter 9](09-vae.md)).
+- **VAR (Visual Autoregressive Modeling):** Coarse-to-fine next-scale visual prediction decoding each spatial resolution in parallel ([Chapter 20](20-discrete-visual.md)).
+- **VQ-VAE / VQGAN:** Discrete autoencoders quantising spatial latents to learned codebook indices via straight-through gradients ([Chapter 13](13-latent-diffusion.md), [Chapter 20](20-discrete-visual.md)).
+- **Wasserstein distance:** Minimum-cost optimal transport distance remaining smooth and informative even on disjoint supports ([Chapter 3](03-information.md), [Chapter 8](08-gan.md)).
