@@ -2,11 +2,13 @@
 
 **Code — MIT.** All source code and build/configuration files (`slides/components/`, `slides/lib/`,
 `slides/setup/`, `slides/scripts/`, `slides/global-top.vue`, `slides/justfile`, `slides/package.json`,
-`precompute/*.py`, `precompute/pyproject.toml`, `.github/`) are licensed under the [MIT License](LICENSE).
+`precompute/*.py`, `precompute/pyproject.toml`, `docs/.vitepress/`, `docs/scripts/`, `docs/figures/src/`,
+`docs/package.json`, `.github/`) are licensed under the [MIT License](LICENSE).
 
 **Content — CC BY 4.0.** The slide text, mathematics, diagrams and layout (`slides/slides.md`,
 `slides/slides.en.md`, `slides/styles/`, `slides/slides.pdf`, `slides/slides.en.pdf`), the documentation
-(`README.md`, `slides/README.md`, `precompute/README.md`, `docs/`), the measurement records
+prose, figures and bibliography (`README.md`, `slides/README.md`, `precompute/README.md`, `docs/*.md`,
+`docs/guide/`, `docs/repository/`, `docs/figures/*.svg`, `docs/references.json`), the measurement records
 (`precompute/measurements/`, `precompute/*_report.json`) and the toy-model assets produced by this repository's own
 scripts (`slides/public/assets/ddpm/`, `slides/public/assets/fm/`, `slides/public/assets/vae/`) are
 © 2026 Onur Nesvat and licensed under the

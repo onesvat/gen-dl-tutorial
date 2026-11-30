@@ -3,6 +3,7 @@
 Python scripts that produce everything in `slides/public/assets/` that the browser cannot compute on its own:
 the pretrained toy networks (exported as JSON / raw float32) and the images and video from real open-weight
 models. The slides only read these files; you do not need to run anything here to view or present the deck.
+See also the high-level guide in [../docs/repository/precompute.md](../docs/repository/precompute.md).
 
 ## Setup
 

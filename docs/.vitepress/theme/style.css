@@ -4,12 +4,13 @@
   --f-display: var(--vp-font-family-base); --f-body: var(--vp-font-family-base); --f-mono: var(--vp-font-family-mono);
   --vp-c-brand-1: #2556C4; --vp-c-brand-2: #3A6BD8; --vp-c-brand-3: #2556C4; --vp-layout-max-width: 1520px;
 }
+html, body { overflow-x: clip; }
 .dark { --vp-c-brand-1: #8FB0FF; --vp-c-brand-2: #A9C2FF; --vp-c-brand-3: #4C78DD; }
 .VPDoc.has-aside .content-container { max-width: 800px !important; }
 .vp-doc .katex-display { overflow-x: auto; overflow-y: hidden; padding: 4px 0; }
 .vp-doc .katex { font-size: 1.06em; }
 .vp-doc a.cite { text-decoration: none; font-size: .92em; white-space: nowrap; }
-.vp-doc img { background: #fff; border-radius: 8px; padding: 6px; margin: 12px auto; }
+.vp-doc img { background: #fff; border-radius: 8px; padding: 6px; margin: 12px auto; max-width: 100%; box-sizing: border-box; height: auto; }
 .vp-doc details > summary { cursor: pointer; font-weight: 600; }
 .vp-doc details { margin: 12px 0; padding: 4px 14px; border-left: 3px solid var(--vp-c-divider); }
 

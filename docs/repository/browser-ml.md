@@ -54,7 +54,7 @@ and then takes one of two updates:
 | DDPM | a sample of $q(x_s\mid x_t,\hat x_0)$ with $\beta=1-\bar\alpha_t/\bar\alpha_s$ |
 
 Guidance replaces $\varepsilon_\theta$ by $\varepsilon_\varnothing+w(\varepsilon_c-\varepsilon_\varnothing)$ before the
-update. The derivations are in [DDPM](../guide/10-ddpm.md), [score and DDIM](../guide/11-score.md) and
+update. The derivations are in [DDPM](../guide/10-ddpm.md), [score and DDIM](../guide/11-score-sde.md) and
 [guidance](../guide/12-guidance.md).
 
 ## Worker pool

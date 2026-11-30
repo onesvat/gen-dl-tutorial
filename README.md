@@ -2,10 +2,11 @@
 
 **[English](#english) · [Türkçe](#türkçe)**
 
-| | Live slides | PDF |
+| | Live site | PDF / Source |
 |---|---|---|
-| English | https://onesvat.github.io/gen-dl-tutorial/en/ | [`slides/slides.en.pdf`](slides/slides.en.pdf) |
-| Türkçe | https://onesvat.github.io/gen-dl-tutorial/ | [`slides/slides.pdf`](slides/slides.pdf) |
+| English slides | https://onesvat.github.io/gen-dl-tutorial/en/ | [`slides/slides.en.pdf`](slides/slides.en.pdf) |
+| Turkish slides | https://onesvat.github.io/gen-dl-tutorial/ | [`slides/slides.pdf`](slides/slides.pdf) |
+| Documentation (English) | https://onesvat.github.io/gen-dl-tutorial/docs/ | [`docs/`](docs/) (26-chapter guide + repo docs) |
 
 ---
 
@@ -36,7 +37,7 @@ What makes it different from a static deck:
 |---|---|---|
 | [`slides/`](slides/) | Slidev deck, Vue demo components, TypeScript ML code for the browser | [slides/README.md](slides/README.md) |
 | [`precompute/`](precompute/) | Python/PyTorch scripts that produce the pretrained toy networks and real-model images | [precompute/README.md](precompute/README.md) |
-| [`docs/demos.md`](docs/demos.md) | Slide → component → code → asset → script map for every demo | — |
+| [`docs/`](docs/) | VitePress documentation site: 26-chapter textbook (*How generative AI works*), repository guide, demo map, 110 verified references | [docs/guide/index.md](docs/guide/index.md) · [docs/repository/index.md](docs/repository/index.md) · [docs/demos.md](docs/demos.md) |
 
 ### Quick start
 
@@ -110,9 +111,9 @@ pnpm dev            # Türkçe sunum:   http://localhost:3030
 pnpm dev:en         # İngilizce sunum: http://localhost:3031
 ```
 
-Canlı sürüm: https://onesvat.github.io/gen-dl-tutorial/ (İngilizcesi `/en/` altında). İki sunum aynı demo
-bileşenlerini kullanıyor; arayüz dili sunumun diline göre değişiyor. Demoların hangi slaytta olduğunu ve hangi kodu
-kullandığını [docs/demos.md](docs/demos.md) gösteriyor. Teknik belgeler İngilizce.
+Canlı sürüm: https://onesvat.github.io/gen-dl-tutorial/ (İngilizcesi `/en/`, VitePress dokümantasyon sitesi `/docs/` altında). İki sunum aynı demo
+bileşenlerini kullanıyor; arayüz dili sunumun diline göre değişiyor. 26 bölümlük İngilizce ders kitabı ([docs/guide/](docs/guide/index.md)),
+depo dokümantasyonu ([docs/repository/](docs/repository/index.md)) ve demo haritası ([docs/demos.md](docs/demos.md)) `docs/` klasöründe.
 
 Gereksinimler: Node 22+ ve pnpm. Varlıkları yeniden üretmek için ayrıca Python 3.12, uv ve bir NVIDIA GPU gerekir.
 Oyuncak ağlar neredeyse hiç VRAM kullanmıyor; en büyük gerçek model betiği 16–17 GB VRAM, video betiği yaklaşık
@@ -122,7 +123,7 @@ Oyuncak ağlar neredeyse hiç VRAM kullanmıyor; en büyük gerçek model betiğ
 |---|---|
 | [`slides/`](slides/) | Slidev sunumları, Vue demo bileşenleri, tarayıcıda çalışan TypeScript ML kodu |
 | [`precompute/`](precompute/) | Oyuncak ağları ve gerçek model görsellerini üreten Python betikleri, ölçüm ve doğrulama araçları |
-| [`docs/`](docs/) | Her demo için slayt → bileşen → kod → varlık → betik haritası |
+| [`docs/`](docs/) | VitePress dokümantasyon sitesi: 26 bölümlük ders kitabı, depo kılavuzu, demo haritası ve 110 doğrulanmış kaynak |
 
 ### Lisans
 

@@ -76,7 +76,7 @@ Three kinds of demos:
   weights or images come from `public/assets/`, produced by `../precompute/`. The network definitions in
   `lib/ddpm.ts` and `lib/fm.ts` mirror the Python ones exactly; keep them in sync if you change either side.
 
-The full slide → component → asset → script map is in [../docs/demos.md](../docs/demos.md).
+The full slide → component → asset → script map is in [../docs/demos.md](../docs/demos.md), and architectural guides are in [../docs/repository/slides.md](../docs/repository/slides.md) and [../docs/repository/browser-ml.md](../docs/repository/browser-ml.md).
 
 ## Languages
 
