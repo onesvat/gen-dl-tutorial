@@ -41,7 +41,7 @@ Gauss gürültüsünden görüntü ve video üreten modellerin çalışma mantı
 # Sunumun akışı
 
 <div class="grid grid-cols-7 gap-3.5 mt-8">
-  <Link v-for="(s, i) in [
+  <SlideLink v-for="(s, i) in [
     ['00', 'Temeller', 'Problem tanımı ve temel kavramlar', 'giris'],
     ['01', 'GAN / VAE', 'Gürültüden tek adımda üretim', 'gan'],
     ['02', 'Diffusion', 'Küçük adımlarla gürültü temizleme', 'diffusion'],
@@ -55,7 +55,7 @@ Gauss gürültüsünden görüntü ve video üreten modellerin çalışma mantı
       <div class="font-semibold text-[1.12rem] leading-snug mt-2" style="font-family: var(--f-display); color: var(--c-ink)">{{ s[1] }}</div>
     </div>
     <div class="text-[0.92rem] muted leading-snug mt-3">{{ s[2] }}</div>
-  </Link>
+  </SlideLink>
 </div>
 
 <div class="text-[0.92rem] muted mt-3"><b>GAN</b>: Generative Adversarial Network · <b>VAE</b>: Variational Autoencoder · <b>DiT</b>: Diffusion Transformer</div>
@@ -1398,7 +1398,7 @@ Dinlediğiniz için teşekkürler.
 
 <div class="text-center text-2xl mt-6 muted">Sorularınız varsa alabilirim.</div>
 
-<div class="text-center text-base mt-16 muted"><Link to="ek" class="!text-inherit px-5 py-2 rounded-full border border-white/20 !no-underline hover:border-white/50 transition">Ek: etkileşimli demolar →</Link></div>
+<div class="text-center text-base mt-16 muted"><SlideLink to="ek" class="!text-inherit px-5 py-2 rounded-full border border-white/20 !no-underline hover:border-white/50 transition">Ek: etkileşimli demolar →</SlideLink></div>
 
 ---
 routeAlias: ek
@@ -1411,7 +1411,7 @@ routeAlias: ek
 <div class="text-base muted mb-6">Bu bölüm sunum süresine dahil değildir; soru geldiğinde ilgili konuyu etkileşimli göstermek için hazırlanmıştır.</div>
 
 <div class="grid grid-cols-3 gap-5 text-base">
-  <Link v-for="(s, i) in [
+  <SlideLink v-for="(s, i) in [
     ['01 · VAE · D3', 'Reparametrization', 'z = μ + σε ile gradyan akışı ve KL hesabı', 'ek-reparam'],
     ['02 · Diffusion · D5', 'Tek piksel hesabı', 'Gürültü hatasının x̂₀ hatasına büyümesi', 'ek-pixel'],
     ['02 · Guidance · D8', '2B classifier-free guidance', 'Üç Gauss sınıfı, w ile sadakat/çeşitlilik', 'ek-cfg'],
@@ -1424,7 +1424,7 @@ routeAlias: ek
     <div class="mono noise text-[0.8rem] font-semibold">{{ s[0] }}</div>
     <div class="font-semibold text-lg leading-snug mt-1" style="font-family: var(--f-display); color: var(--c-ink)">{{ s[1] }}</div>
     <div class="text-[0.9rem] muted mt-1.5 leading-snug">{{ s[2] }}</div>
-  </Link>
+  </SlideLink>
 </div>
 
 <div class="mathbox mt-6 text-[0.9rem] muted leading-relaxed">

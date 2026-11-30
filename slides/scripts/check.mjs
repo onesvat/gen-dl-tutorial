@@ -10,7 +10,7 @@ const errs = []
 p.on('pageerror', e => { if (!/Wake Lock/.test(String(e))) errs.push(`[${p.url()}] ${e}`) })
 const U = U0.replace(/\/$/, '')
 // A 404 on the slide document itself is how GitHub Pages serves SPA deep links (via 404.html); not an error.
-const slideDoc = new RegExp('^' + U.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '/\\d+(\\?.*)?$')
+const slideDoc = new RegExp('^' + U.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '/\\d+/?(\\?.*)?$')
 p.on('response', r => { if (r.status() >= 400 && !(r.status() === 404 && r.request().isNavigationRequest() && slideDoc.test(r.url()))) errs.push(`[${p.url()}] HTTP ${r.status()} ${r.url()}`) })
 p.on('console', m => {
   if (m.type() !== 'error' || /FloatingVue|Wake Lock/.test(m.text())) return
@@ -18,6 +18,12 @@ p.on('console', m => {
   errs.push(`[${p.url()}] ${m.text()}`)
 })
 let problems = 0
+// A shared slide URL may have a trailing slash. Its cards still target deck routes.
+await p.goto(`${U}/2/`, { waitUntil: 'domcontentloaded' })
+await p.locator('.slidev-page-2 a.card').first().click()
+await p.waitForURL(`${U}/giris`, { timeout: 5000 })
+await p.waitForSelector('.slidev-page-3')
+
 await p.goto(`${U}/1`, { waitUntil: 'domcontentloaded' })
 await p.waitForSelector('.slidev-page-1')
 const total = await p.evaluate(() => window.__slidev__?.nav?.total || 43)

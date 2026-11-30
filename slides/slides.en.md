@@ -41,7 +41,7 @@ How models that generate images and video from Gaussian noise work: the data flo
 # The flow of the talk
 
 <div class="grid grid-cols-7 gap-3.5 mt-8">
-  <Link v-for="(s, i) in [
+  <SlideLink v-for="(s, i) in [
     ['00', 'Foundations', 'Problem definition and basic concepts', 'giris'],
     ['01', 'GAN / VAE', 'One-step generation from noise', 'gan'],
     ['02', 'Diffusion', 'Denoising in small steps', 'diffusion'],
@@ -55,7 +55,7 @@ How models that generate images and video from Gaussian noise work: the data flo
       <div class="font-semibold text-[1.12rem] leading-snug mt-2" style="font-family: var(--f-display); color: var(--c-ink)">{{ s[1] }}</div>
     </div>
     <div class="text-[0.92rem] muted leading-snug mt-3">{{ s[2] }}</div>
-  </Link>
+  </SlideLink>
 </div>
 
 <div class="text-[0.92rem] muted mt-3"><b>GAN</b>: Generative Adversarial Network · <b>VAE</b>: Variational Autoencoder · <b>DiT</b>: Diffusion Transformer</div>
@@ -1398,7 +1398,7 @@ Thank you for listening.
 
 <div class="text-center text-2xl mt-6 muted">I am happy to take questions.</div>
 
-<div class="text-center text-base mt-16 muted"><Link to="ek" class="!text-inherit px-5 py-2 rounded-full border border-white/20 !no-underline hover:border-white/50 transition">Appendix: interactive demos →</Link></div>
+<div class="text-center text-base mt-16 muted"><SlideLink to="ek" class="!text-inherit px-5 py-2 rounded-full border border-white/20 !no-underline hover:border-white/50 transition">Appendix: interactive demos →</SlideLink></div>
 
 ---
 routeAlias: ek
@@ -1411,7 +1411,7 @@ routeAlias: ek
 <div class="text-base muted mb-6">This section is not part of the talk's running time; it is prepared to show the relevant topic interactively when a question comes up.</div>
 
 <div class="grid grid-cols-3 gap-5 text-base">
-  <Link v-for="(s, i) in [
+  <SlideLink v-for="(s, i) in [
     ['01 · VAE · D3', 'Reparameterisation', 'Gradient flow and the KL computation with z = μ + σε', 'ek-reparam'],
     ['02 · Diffusion · D5', 'Single-pixel calculation', 'How the noise error grows into the x̂₀ error', 'ek-pixel'],
     ['02 · Guidance · D8', '2D classifier-free guidance', 'Three Gaussian classes, fidelity/diversity with w', 'ek-cfg'],
@@ -1424,7 +1424,7 @@ routeAlias: ek
     <div class="mono noise text-[0.8rem] font-semibold">{{ s[0] }}</div>
     <div class="font-semibold text-lg leading-snug mt-1" style="font-family: var(--f-display); color: var(--c-ink)">{{ s[1] }}</div>
     <div class="text-[0.9rem] muted mt-1.5 leading-snug">{{ s[2] }}</div>
-  </Link>
+  </SlideLink>
 </div>
 
 <div class="mathbox mt-6 text-[0.9rem] muted leading-relaxed">
