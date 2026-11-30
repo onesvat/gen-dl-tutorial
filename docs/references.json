@@ -1,1 +1,1013 @@
-{}
+{
+  "prince2023": {
+    "authors": "Simon J. D. Prince",
+    "year": 2023,
+    "title": "Understanding Deep Learning",
+    "venue": "MIT Press",
+    "group": "textbook",
+    "url": "https://udlbook.github.io/udlbook/",
+    "verified": true
+  },
+  "bishop2024": {
+    "authors": "Christopher M. Bishop and Hugh Bishop",
+    "year": 2024,
+    "title": "Deep Learning: Foundations and Concepts",
+    "venue": "Springer",
+    "group": "textbook",
+    "verified": true,
+    "doi": "10.1007/978-3-031-45468-4"
+  },
+  "murphy2023": {
+    "authors": "Kevin P. Murphy",
+    "year": 2023,
+    "title": "Probabilistic Machine Learning: Advanced Topics",
+    "venue": "MIT Press",
+    "group": "textbook",
+    "url": "https://probml.github.io/pml-book/book2.html",
+    "verified": true
+  },
+  "goodfellow2016": {
+    "authors": "Ian Goodfellow, Yoshua Bengio, and Aaron Courville",
+    "year": 2016,
+    "title": "Deep Learning",
+    "venue": "MIT Press",
+    "group": "textbook",
+    "url": "https://www.deeplearningbook.org/",
+    "verified": true
+  },
+  "lipman2024guide": {
+    "authors": "Yaron Lipman et al.",
+    "year": 2024,
+    "title": "Flow Matching Guide and Code",
+    "venue": "arXiv preprint",
+    "group": "textbook",
+    "verified": true,
+    "arxiv": "2412.06264"
+  },
+  "holderrieth2025": {
+    "authors": "Peter Holderrieth and Ezra Erives",
+    "year": 2025,
+    "title": "An Introduction to Flow Matching and Diffusion Models",
+    "venue": "MIT 6.S184 Lecture Notes (arXiv)",
+    "group": "textbook",
+    "verified": true,
+    "arxiv": "2506.02070"
+  },
+  "luo2022": {
+    "authors": "Calvin Luo",
+    "year": 2022,
+    "title": "Understanding Diffusion Models: A Unified Perspective",
+    "venue": "arXiv preprint",
+    "group": "textbook",
+    "verified": true,
+    "arxiv": "2208.11970"
+  },
+  "chan2024": {
+    "authors": "Stanley H. Chan",
+    "year": 2024,
+    "title": "Tutorial on Diffusion Models for Imaging and Vision",
+    "venue": "Foundations and Trends in Computer Graphics and Vision",
+    "group": "textbook",
+    "verified": true,
+    "arxiv": "2403.18103"
+  },
+  "brenier1991": {
+    "authors": "Yann Brenier",
+    "year": 1991,
+    "title": "Polar factorization and monotone rearrangement of vector-valued functions",
+    "venue": "Communications on Pure and Applied Mathematics, 44(4), 375–417",
+    "group": "foundations",
+    "verified": true,
+    "doi": "10.1002/cpa.3160440402"
+  },
+  "cybenko1989": {
+    "authors": "G. Cybenko",
+    "year": 1989,
+    "title": "Approximation by superpositions of a sigmoidal function",
+    "venue": "Mathematics of Control, Signals and Systems, 2(4), 303–314",
+    "group": "foundations",
+    "verified": true,
+    "doi": "10.1007/BF02551274"
+  },
+  "hornik1991": {
+    "authors": "Kurt Hornik",
+    "year": 1991,
+    "title": "Approximation capabilities of multilayer feedforward networks",
+    "venue": "Neural Networks, 4(2), 251–257",
+    "group": "foundations",
+    "verified": true,
+    "doi": "10.1016/0893-6080(91)90009-T"
+  },
+  "feller1949": {
+    "authors": "William Feller",
+    "year": 1949,
+    "title": "On the Theory of Stochastic Processes, with Particular Reference to Applications",
+    "venue": "Proceedings of the First Berkeley Symposium on Mathematical Statistics and Probability (reprinted in Selected Papers I, Springer)",
+    "group": "foundations",
+    "verified": true,
+    "doi": "10.1007/978-3-319-16859-3_42"
+  },
+  "anderson1982": {
+    "authors": "Brian D.O. Anderson",
+    "year": 1982,
+    "title": "Reverse-time diffusion equation models",
+    "venue": "Stochastic Processes and their Applications, 12(3), 313–326",
+    "group": "foundations",
+    "verified": true,
+    "doi": "10.1016/0304-4149(82)90051-5"
+  },
+  "ronneberger2015": {
+    "authors": "Olaf Ronneberger, Philipp Fischer, and Thomas Brox",
+    "year": 2015,
+    "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+    "venue": "MICCAI 2015",
+    "group": "foundations",
+    "verified": true,
+    "doi": "10.1007/978-3-319-24574-4_28",
+    "arxiv": "1505.04597"
+  },
+  "vaswani2017": {
+    "authors": "Ashish Vaswani et al.",
+    "year": 2017,
+    "title": "Attention Is All You Need",
+    "venue": "NeurIPS 2017",
+    "group": "foundations",
+    "verified": true,
+    "arxiv": "1706.03762"
+  },
+  "goyal2017": {
+    "authors": "Priya Goyal et al.",
+    "year": 2017,
+    "title": "Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour",
+    "venue": "arXiv preprint",
+    "group": "foundations",
+    "verified": true,
+    "arxiv": "1706.02677"
+  },
+  "heusel2017": {
+    "authors": "Martin Heusel et al.",
+    "year": 2017,
+    "title": "GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium",
+    "venue": "NeurIPS 2017",
+    "group": "foundations",
+    "verified": true,
+    "arxiv": "1706.08500"
+  },
+  "zhang2018lpips": {
+    "authors": "Richard Zhang et al.",
+    "year": 2018,
+    "title": "The Unreasonable Effectiveness of Deep Features as a Perceptual Metric",
+    "venue": "CVPR 2018",
+    "group": "foundations",
+    "verified": true,
+    "doi": "10.1109/CVPR.2018.00068",
+    "arxiv": "1801.03924"
+  },
+  "kynkaanniemi2019": {
+    "authors": "Tuomas Kynkäänniemi et al.",
+    "year": 2019,
+    "title": "Improved Precision and Recall Metric for Assessing Generative Models",
+    "venue": "NeurIPS 2019",
+    "group": "foundations",
+    "verified": true,
+    "arxiv": "1904.06991"
+  },
+  "dosovitskiy2021": {
+    "authors": "Alexey Dosovitskiy et al.",
+    "year": 2021,
+    "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+    "venue": "ICLR 2021",
+    "group": "foundations",
+    "verified": true,
+    "arxiv": "2010.11929"
+  },
+  "xiao2022": {
+    "authors": "Zhisheng Xiao, Karsten Kreis, and Arash Vahdat",
+    "year": 2022,
+    "title": "Tackling the Generative Learning Trilemma with Denoising Diffusion GANs",
+    "venue": "ICLR 2022",
+    "group": "foundations",
+    "verified": true,
+    "arxiv": "2112.07804"
+  },
+  "goodfellow2014": {
+    "authors": "Ian J. Goodfellow et al.",
+    "year": 2014,
+    "title": "Generative Adversarial Networks",
+    "venue": "NeurIPS 2014",
+    "group": "classical",
+    "verified": true,
+    "arxiv": "1406.2661"
+  },
+  "radford2016": {
+    "authors": "Alec Radford, Luke Metz, and Soumith Chintala",
+    "year": 2016,
+    "title": "Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks",
+    "venue": "ICLR 2016",
+    "group": "classical",
+    "verified": true,
+    "arxiv": "1511.06434"
+  },
+  "arjovsky2017principled": {
+    "authors": "Martin Arjovsky and Léon Bottou",
+    "year": 2017,
+    "title": "Towards Principled Methods for Training Generative Adversarial Networks",
+    "venue": "ICLR 2017",
+    "group": "classical",
+    "verified": true,
+    "arxiv": "1701.04862"
+  },
+  "arjovsky2017wgan": {
+    "authors": "Martin Arjovsky, Soumith Chintala, and Léon Bottou",
+    "year": 2017,
+    "title": "Wasserstein GAN",
+    "venue": "ICML 2017",
+    "group": "classical",
+    "verified": true,
+    "arxiv": "1701.07875"
+  },
+  "gulrajani2017": {
+    "authors": "Ishaan Gulrajani et al.",
+    "year": 2017,
+    "title": "Improved Training of Wasserstein GANs",
+    "venue": "NeurIPS 2017",
+    "group": "classical",
+    "verified": true,
+    "arxiv": "1704.00028"
+  },
+  "miyato2018": {
+    "authors": "Takeru Miyato et al.",
+    "year": 2018,
+    "title": "Spectral Normalization for Generative Adversarial Networks",
+    "venue": "ICLR 2018",
+    "group": "classical",
+    "verified": true,
+    "arxiv": "1802.05957"
+  },
+  "karras2019stylegan": {
+    "authors": "Tero Karras, Samuli Laine, and Timo Aila",
+    "year": 2019,
+    "title": "A Style-Based Generator Architecture for Generative Adversarial Networks",
+    "venue": "CVPR 2019",
+    "group": "classical",
+    "verified": true,
+    "doi": "10.1109/CVPR.2019.00453",
+    "arxiv": "1812.04948"
+  },
+  "kingma2014": {
+    "authors": "Diederik P. Kingma and Max Welling",
+    "year": 2014,
+    "title": "Auto-Encoding Variational Bayes",
+    "venue": "ICLR 2014",
+    "group": "classical",
+    "verified": true,
+    "arxiv": "1312.6114"
+  },
+  "rezende2014": {
+    "authors": "Danilo Jimenez Rezende, Shakir Mohamed, and Daan Wierstra",
+    "year": 2014,
+    "title": "Stochastic Backpropagation and Approximate Inference in Deep Generative Models",
+    "venue": "ICML 2014",
+    "group": "classical",
+    "verified": true,
+    "arxiv": "1401.4082"
+  },
+  "dinh2017": {
+    "authors": "Laurent Dinh, Jascha Sohl-Dickstein, and Samy Bengio",
+    "year": 2017,
+    "title": "Density estimation using Real NVP",
+    "venue": "ICLR 2017",
+    "group": "classical",
+    "verified": true,
+    "arxiv": "1605.08803"
+  },
+  "chen2018node": {
+    "authors": "Ricky T. Q. Chen et al.",
+    "year": 2018,
+    "title": "Neural Ordinary Differential Equations",
+    "venue": "NeurIPS 2018",
+    "group": "classical",
+    "verified": true,
+    "arxiv": "1806.07366"
+  },
+  "vincent2011": {
+    "authors": "Pascal Vincent",
+    "year": 2011,
+    "title": "A Connection Between Score Matching and Denoising Autoencoders",
+    "venue": "Neural Computation, 23(7), 1661–1674",
+    "group": "diffusion",
+    "verified": true,
+    "doi": "10.1162/NECO_a_00142"
+  },
+  "sohldickstein2015": {
+    "authors": "Jascha Sohl-Dickstein et al.",
+    "year": 2015,
+    "title": "Deep Unsupervised Learning using Nonequilibrium Thermodynamics",
+    "venue": "ICML 2015",
+    "group": "diffusion",
+    "verified": true,
+    "arxiv": "1503.03585"
+  },
+  "song2019": {
+    "authors": "Yang Song and Stefano Ermon",
+    "year": 2019,
+    "title": "Generative Modeling by Estimating Gradients of the Data Distribution",
+    "venue": "NeurIPS 2019",
+    "group": "diffusion",
+    "verified": true,
+    "arxiv": "1907.05600"
+  },
+  "ho2020": {
+    "authors": "Jonathan Ho, Ajay Jain, and Pieter Abbeel",
+    "year": 2020,
+    "title": "Denoising Diffusion Probabilistic Models",
+    "venue": "NeurIPS 2020",
+    "group": "diffusion",
+    "verified": true,
+    "arxiv": "2006.11239"
+  },
+  "song2021ddim": {
+    "authors": "Jiaming Song, Chenlin Meng, and Stefano Ermon",
+    "year": 2021,
+    "title": "Denoising Diffusion Implicit Models",
+    "venue": "ICLR 2021",
+    "group": "diffusion",
+    "verified": true,
+    "arxiv": "2010.02502"
+  },
+  "song2021sde": {
+    "authors": "Yang Song et al.",
+    "year": 2021,
+    "title": "Score-Based Generative Modeling through Stochastic Differential Equations",
+    "venue": "ICLR 2021",
+    "group": "diffusion",
+    "verified": true,
+    "arxiv": "2011.13456"
+  },
+  "nichol2021": {
+    "authors": "Alex Nichol and Prafulla Dhariwal",
+    "year": 2021,
+    "title": "Improved Denoising Diffusion Probabilistic Models",
+    "venue": "ICML 2021",
+    "group": "diffusion",
+    "verified": true,
+    "arxiv": "2102.09672"
+  },
+  "dhariwal2021": {
+    "authors": "Prafulla Dhariwal and Alex Nichol",
+    "year": 2021,
+    "title": "Diffusion Models Beat GANs on Image Synthesis",
+    "venue": "NeurIPS 2021",
+    "group": "diffusion",
+    "verified": true,
+    "arxiv": "2105.05233"
+  },
+  "kingma2021vdm": {
+    "authors": "Diederik P. Kingma et al.",
+    "year": 2021,
+    "title": "Variational Diffusion Models",
+    "venue": "NeurIPS 2021",
+    "group": "diffusion",
+    "verified": true,
+    "arxiv": "2107.00630"
+  },
+  "ho2022cfg": {
+    "authors": "Jonathan Ho and Tim Salimans",
+    "year": 2022,
+    "title": "Classifier-Free Diffusion Guidance",
+    "venue": "NeurIPS 2021 Workshop on Deep Generative Models and Downstream Applications",
+    "group": "diffusion",
+    "verified": true,
+    "arxiv": "2207.12598"
+  },
+  "karras2022edm": {
+    "authors": "Tero Karras et al.",
+    "year": 2022,
+    "title": "Elucidating the Design Space of Diffusion-Based Generative Models",
+    "venue": "NeurIPS 2022",
+    "group": "diffusion",
+    "verified": true,
+    "arxiv": "2206.00364"
+  },
+  "lu2022dpm": {
+    "authors": "Cheng Lu et al.",
+    "year": 2022,
+    "title": "DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps",
+    "venue": "NeurIPS 2022",
+    "group": "diffusion",
+    "verified": true,
+    "arxiv": "2206.00927"
+  },
+  "meng2023distill": {
+    "authors": "Chenlin Meng et al.",
+    "year": 2023,
+    "title": "On Distillation of Guided Diffusion Models",
+    "venue": "CVPR 2023",
+    "group": "diffusion",
+    "verified": true,
+    "arxiv": "2210.03142"
+  },
+  "kingma2023": {
+    "authors": "Diederik P. Kingma and Ruiqi Gao",
+    "year": 2023,
+    "title": "Understanding Diffusion Objectives as the ELBO with Simple Data Augmentation",
+    "venue": "NeurIPS 2023",
+    "group": "diffusion",
+    "verified": true,
+    "arxiv": "2303.00848"
+  },
+  "lin2024": {
+    "authors": "Shanchuan Lin et al.",
+    "year": 2024,
+    "title": "Common Diffusion Noise Schedules and Sample Steps are Flawed",
+    "venue": "WACV 2024",
+    "group": "diffusion",
+    "verified": true,
+    "doi": "10.1109/WACV57701.2024.00532",
+    "arxiv": "2305.08891"
+  },
+  "kynkaanniemi2024": {
+    "authors": "Tuomas Kynkäänniemi et al.",
+    "year": 2024,
+    "title": "Applying Guidance in a Limited Interval Improves Sample and Distribution Quality in Diffusion Models",
+    "venue": "NeurIPS 2024",
+    "group": "diffusion",
+    "verified": true,
+    "arxiv": "2404.07724"
+  },
+  "raffel2020t5": {
+    "authors": "Colin Raffel et al.",
+    "year": 2020,
+    "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+    "venue": "Journal of Machine Learning Research, 21(140), 1–67",
+    "group": "scaling",
+    "verified": true,
+    "arxiv": "1910.10683"
+  },
+  "radford2021clip": {
+    "authors": "Alec Radford et al.",
+    "year": 2021,
+    "title": "Learning Transferable Visual Models From Natural Language Supervision",
+    "venue": "ICML 2021",
+    "group": "scaling",
+    "verified": true,
+    "arxiv": "2103.00020"
+  },
+  "rombach2022": {
+    "authors": "Robin Rombach et al.",
+    "year": 2022,
+    "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+    "venue": "CVPR 2022",
+    "group": "scaling",
+    "verified": true,
+    "doi": "10.1109/CVPR52688.2022.01042",
+    "arxiv": "2112.10752"
+  },
+  "saharia2022imagen": {
+    "authors": "Chitwan Saharia et al.",
+    "year": 2022,
+    "title": "Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding",
+    "venue": "NeurIPS 2022",
+    "group": "scaling",
+    "verified": true,
+    "arxiv": "2205.11487"
+  },
+  "peebles2023": {
+    "authors": "William Peebles and Saining Xie",
+    "year": 2023,
+    "title": "Scalable Diffusion Models with Transformers",
+    "venue": "ICCV 2023",
+    "group": "scaling",
+    "verified": true,
+    "doi": "10.1109/ICCV51070.2023.00387",
+    "arxiv": "2212.09748"
+  },
+  "blattmann2023videoldm": {
+    "authors": "Andreas Blattmann et al.",
+    "year": 2023,
+    "title": "Align your Latents: High-Resolution Video Synthesis with Latent Diffusion Models",
+    "venue": "CVPR 2023",
+    "group": "scaling",
+    "verified": true,
+    "doi": "10.1109/CVPR52729.2023.02161",
+    "arxiv": "2304.08818"
+  },
+  "betker2023dalle3": {
+    "authors": "James Betker et al.",
+    "year": 2023,
+    "title": "Improving Image Generation with Better Captions",
+    "venue": "OpenAI Technical Report",
+    "group": "scaling",
+    "url": "https://cdn.openai.com/papers/dall-e-3.pdf",
+    "verified": true
+  },
+  "podell2024": {
+    "authors": "Dustin Podell et al.",
+    "year": 2024,
+    "title": "SDXL: Improving Latent Diffusion Models for High-Resolution Image Synthesis",
+    "venue": "ICLR 2024",
+    "group": "scaling",
+    "verified": true,
+    "arxiv": "2307.01952"
+  },
+  "guo2024animatediff": {
+    "authors": "Yuwei Guo et al.",
+    "year": 2024,
+    "title": "AnimateDiff: Animate Your Personalized Text-to-Image Diffusion Models without Specific Tuning",
+    "venue": "ICLR 2024",
+    "group": "scaling",
+    "verified": true,
+    "arxiv": "2307.04725"
+  },
+  "esser2024sd3": {
+    "authors": "Patrick Esser et al.",
+    "year": 2024,
+    "title": "Scaling Rectified Flow Transformers for High-Resolution Image Synthesis",
+    "venue": "ICML 2024",
+    "group": "scaling",
+    "verified": true,
+    "arxiv": "2403.03206"
+  },
+  "huang2024vbench": {
+    "authors": "Ziqi Huang et al.",
+    "year": 2024,
+    "title": "VBench: Comprehensive Benchmark Suite for Video Generative Models",
+    "venue": "CVPR 2024",
+    "group": "scaling",
+    "verified": true,
+    "doi": "10.1109/CVPR52733.2024.02060",
+    "arxiv": "2311.17982"
+  },
+  "chen2024forcing": {
+    "authors": "Boyuan Chen et al.",
+    "year": 2024,
+    "title": "Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion",
+    "venue": "NeurIPS 2024",
+    "group": "scaling",
+    "verified": true,
+    "arxiv": "2407.01392"
+  },
+  "unterthiner2019fvd": {
+    "authors": "Thomas Unterthiner et al.",
+    "year": 2019,
+    "title": "Towards Accurate Generative Models of Video: A New Metric & Challenges",
+    "venue": "arXiv preprint / ICLR 2019 Workshop",
+    "group": "scaling",
+    "verified": true,
+    "arxiv": "1812.01717"
+  },
+  "qin2025lumina": {
+    "authors": "Qi Qin et al.",
+    "year": 2025,
+    "title": "Lumina-Image 2.0: A Unified and Efficient Image Generative Framework",
+    "venue": "arXiv preprint",
+    "group": "scaling",
+    "verified": true,
+    "arxiv": "2503.21758"
+  },
+  "wan2025": {
+    "authors": "Wan Team",
+    "year": 2025,
+    "title": "Wan: Open and Advanced Large-Scale Video Generative Models",
+    "venue": "arXiv preprint",
+    "group": "scaling",
+    "verified": true,
+    "arxiv": "2503.20314"
+  },
+  "salimans2022prog": {
+    "authors": "Tim Salimans and Jonathan Ho",
+    "year": 2022,
+    "title": "Progressive Distillation for Fast Sampling of Diffusion Models",
+    "venue": "ICLR 2022",
+    "group": "flow",
+    "verified": true,
+    "arxiv": "2202.00512"
+  },
+  "lipman2023": {
+    "authors": "Yaron Lipman et al.",
+    "year": 2023,
+    "title": "Flow Matching for Generative Modeling",
+    "venue": "ICLR 2023",
+    "group": "flow",
+    "verified": true,
+    "arxiv": "2210.02747"
+  },
+  "liu2023rectified": {
+    "authors": "Xingchao Liu, Chengyue Gong, and Qiang Liu",
+    "year": 2023,
+    "title": "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+    "venue": "ICLR 2023",
+    "group": "flow",
+    "verified": true,
+    "arxiv": "2209.03003"
+  },
+  "albergo2023": {
+    "authors": "Michael S. Albergo and Eric Vanden-Eijnden",
+    "year": 2023,
+    "title": "Building Normalizing Flows with Stochastic Interpolants",
+    "venue": "ICLR 2023",
+    "group": "flow",
+    "verified": true,
+    "arxiv": "2209.15571"
+  },
+  "pooladian2023": {
+    "authors": "Aram-Alexandre Pooladian et al.",
+    "year": 2023,
+    "title": "Multisample Flow Matching: Straightening Flows with Minibatch Couplings",
+    "venue": "ICML 2023",
+    "group": "flow",
+    "verified": true,
+    "arxiv": "2304.14772"
+  },
+  "song2023cm": {
+    "authors": "Yang Song et al.",
+    "year": 2023,
+    "title": "Consistency Models",
+    "venue": "ICML 2023",
+    "group": "flow",
+    "verified": true,
+    "arxiv": "2303.01469"
+  },
+  "luo2023lcm": {
+    "authors": "Simian Luo et al.",
+    "year": 2023,
+    "title": "Latent Consistency Models: Synthesizing High-Resolution Images with Few-Step Inference",
+    "venue": "arXiv preprint",
+    "group": "flow",
+    "verified": true,
+    "arxiv": "2310.04378"
+  },
+  "tong2024otcfm": {
+    "authors": "Alexander Tong et al.",
+    "year": 2024,
+    "title": "Improving and generalizing flow-based generative models with minibatch optimal transport",
+    "venue": "Transactions on Machine Learning Research (TMLR)",
+    "group": "flow",
+    "verified": true,
+    "arxiv": "2302.00482"
+  },
+  "ma2024sit": {
+    "authors": "Nanye Ma et al.",
+    "year": 2024,
+    "title": "SiT: Exploring Flow and Diffusion-based Generative Models with Scalable Interpolant Transformers",
+    "venue": "ECCV 2024",
+    "group": "flow",
+    "verified": true,
+    "arxiv": "2401.08740"
+  },
+  "sauer2024add": {
+    "authors": "Axel Sauer et al.",
+    "year": 2024,
+    "title": "Adversarial Diffusion Distillation",
+    "venue": "ECCV 2024",
+    "group": "flow",
+    "verified": true,
+    "doi": "10.1007/978-3-031-73016-0_6",
+    "arxiv": "2311.17042"
+  },
+  "sauer2024ladd": {
+    "authors": "Axel Sauer et al.",
+    "year": 2024,
+    "title": "Fast High-Resolution Image Synthesis with Latent Adversarial Diffusion Distillation",
+    "venue": "arXiv preprint",
+    "group": "flow",
+    "verified": true,
+    "arxiv": "2403.12015"
+  },
+  "yin2024dmd": {
+    "authors": "Tianwei Yin et al.",
+    "year": 2024,
+    "title": "One-step Diffusion with Distribution Matching Distillation",
+    "venue": "CVPR 2024",
+    "group": "flow",
+    "verified": true,
+    "arxiv": "2311.18828"
+  },
+  "frans2025shortcut": {
+    "authors": "Kevin Frans et al.",
+    "year": 2025,
+    "title": "One Step Diffusion via Shortcut Models",
+    "venue": "ICLR 2025",
+    "group": "flow",
+    "verified": true,
+    "arxiv": "2410.12557"
+  },
+  "geng2025meanflow": {
+    "authors": "Zhengyang Geng et al.",
+    "year": 2025,
+    "title": "Mean Flows for One-step Generative Modeling",
+    "venue": "NeurIPS 2025",
+    "group": "flow",
+    "verified": true,
+    "arxiv": "2505.13447"
+  },
+  "vandenoord2017": {
+    "authors": "Aaron van den Oord, Oriol Vinyals, and Koray Kavukcuoglu",
+    "year": 2017,
+    "title": "Neural Discrete Representation Learning",
+    "venue": "NeurIPS 2017",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "1711.00937"
+  },
+  "esser2021vqgan": {
+    "authors": "Patrick Esser, Robin Rombach, and Björn Ommer",
+    "year": 2021,
+    "title": "Taming Transformers for High-Resolution Image Synthesis",
+    "venue": "CVPR 2021",
+    "group": "advanced",
+    "verified": true,
+    "doi": "10.1109/CVPR46437.2021.01268",
+    "arxiv": "2012.09841"
+  },
+  "austin2021d3pm": {
+    "authors": "Jacob Austin et al.",
+    "year": 2021,
+    "title": "Structured Denoising Diffusion Models in Discrete State-Spaces",
+    "venue": "NeurIPS 2021",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2107.03006"
+  },
+  "chang2022maskgit": {
+    "authors": "Huiwen Chang et al.",
+    "year": 2022,
+    "title": "MaskGIT: Masked Generative Image Transformer",
+    "venue": "CVPR 2022",
+    "group": "advanced",
+    "verified": true,
+    "doi": "10.1109/CVPR52688.2022.01103",
+    "arxiv": "2202.04200"
+  },
+  "tian2024var": {
+    "authors": "Keyu Tian et al.",
+    "year": 2024,
+    "title": "Visual Autoregressive Modeling: Scalable Image Generation via Next-Scale Prediction",
+    "venue": "NeurIPS 2024",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2404.02905"
+  },
+  "meng2022sdedit": {
+    "authors": "Chenlin Meng et al.",
+    "year": 2022,
+    "title": "SDEdit: Guided Image Synthesis and Editing with Stochastic Differential Equations",
+    "venue": "ICLR 2022",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2108.01073"
+  },
+  "hertz2023p2p": {
+    "authors": "Amir Hertz et al.",
+    "year": 2023,
+    "title": "Prompt-to-Prompt Image Editing with Cross Attention Control",
+    "venue": "ICLR 2023",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2208.01626"
+  },
+  "mokady2023nulltext": {
+    "authors": "Ron Mokady et al.",
+    "year": 2023,
+    "title": "Null-text Inversion for Editing Real Images using Guided Diffusion Models",
+    "venue": "CVPR 2023",
+    "group": "advanced",
+    "verified": true,
+    "doi": "10.1109/CVPR52729.2023.00585",
+    "arxiv": "2211.09794"
+  },
+  "zhang2023controlnet": {
+    "authors": "Lvmin Zhang, Anyi Rao, and Maneesh Agrawala",
+    "year": 2023,
+    "title": "Adding Conditional Control to Text-to-Image Diffusion Models",
+    "venue": "ICCV 2023",
+    "group": "advanced",
+    "verified": true,
+    "doi": "10.1109/ICCV51070.2023.00355",
+    "arxiv": "2302.05543"
+  },
+  "ye2023ipadapter": {
+    "authors": "Hu Ye et al.",
+    "year": 2023,
+    "title": "IP-Adapter: Text Compatible Image Prompt Adapter for Text-to-Image Diffusion Models",
+    "venue": "arXiv preprint",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2308.06721"
+  },
+  "hu2022lora": {
+    "authors": "Edward J. Hu et al.",
+    "year": 2022,
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "venue": "ICLR 2022",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2106.09685"
+  },
+  "gal2023ti": {
+    "authors": "Rinon Gal et al.",
+    "year": 2023,
+    "title": "An Image is Worth One Word: Personalizing Text-to-Image Generation using Textual Inversion",
+    "venue": "ICLR 2023",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2208.01618"
+  },
+  "ruiz2023dreambooth": {
+    "authors": "Nataniel Ruiz et al.",
+    "year": 2023,
+    "title": "DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation",
+    "venue": "CVPR 2023",
+    "group": "advanced",
+    "verified": true,
+    "doi": "10.1109/CVPR52729.2023.02155",
+    "arxiv": "2208.12242"
+  },
+  "black2024ddpo": {
+    "authors": "Kevin Black et al.",
+    "year": 2024,
+    "title": "Training Diffusion Models with Reinforcement Learning",
+    "venue": "ICLR 2024",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2305.13301"
+  },
+  "wallace2024dpo": {
+    "authors": "Bram Wallace et al.",
+    "year": 2024,
+    "title": "Diffusion Model Alignment Using Direct Preference Optimization",
+    "venue": "CVPR 2024",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2311.12908"
+  },
+  "ma2025scaling": {
+    "authors": "Nanye Ma et al.",
+    "year": 2025,
+    "title": "Inference-Time Scaling for Diffusion Models beyond Scaling Denoising Steps",
+    "venue": "CVPR 2025",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2501.09732"
+  },
+  "mildenhall2020nerf": {
+    "authors": "Ben Mildenhall et al.",
+    "year": 2020,
+    "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+    "venue": "ECCV 2020",
+    "group": "advanced",
+    "verified": true,
+    "doi": "10.1007/978-3-030-58452-8_24",
+    "arxiv": "2003.08934"
+  },
+  "poole2023dreamfusion": {
+    "authors": "Ben Poole et al.",
+    "year": 2023,
+    "title": "DreamFusion: Text-to-3D using 2D Diffusion",
+    "venue": "ICLR 2023",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2209.14988"
+  },
+  "kerbl2023gs": {
+    "authors": "Bernhard Kerbl et al.",
+    "year": 2023,
+    "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+    "venue": "ACM Transactions on Graphics (SIGGRAPH), 42(4)",
+    "group": "advanced",
+    "verified": true,
+    "doi": "10.1145/3592433",
+    "arxiv": "2308.04079"
+  },
+  "bruce2024genie": {
+    "authors": "Jake Bruce et al.",
+    "year": 2024,
+    "title": "Genie: Generative Interactive Environments",
+    "venue": "ICML 2024",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2402.15391"
+  },
+  "liu2023audioldm": {
+    "authors": "Haohe Liu et al.",
+    "year": 2023,
+    "title": "AudioLDM: Text-to-Audio Generation with Latent Diffusion Models",
+    "venue": "ICML 2023",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2301.12503"
+  },
+  "copet2023musicgen": {
+    "authors": "Jade Copet et al.",
+    "year": 2023,
+    "title": "Simple and Controllable Music Generation",
+    "venue": "NeurIPS 2023",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2306.05284"
+  },
+  "zhou2025transfusion": {
+    "authors": "Chunting Zhou et al.",
+    "year": 2025,
+    "title": "Transfusion: Predict the Next Token and Diffuse Images with One Multi-Modal Model",
+    "venue": "ICLR 2025",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2408.11039"
+  },
+  "carlini2023mem": {
+    "authors": "Nicholas Carlini et al.",
+    "year": 2023,
+    "title": "Extracting Training Data from Diffusion Models",
+    "venue": "USENIX Security 2023",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2301.13188"
+  },
+  "wen2023treering": {
+    "authors": "Yuxin Wen et al.",
+    "year": 2023,
+    "title": "Tree-Ring Watermarks: Fingerprints for Diffusion Images that are Invisible and Robust",
+    "venue": "NeurIPS 2023",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2305.20030"
+  },
+  "gandikota2023esd": {
+    "authors": "Rohit Gandikota et al.",
+    "year": 2023,
+    "title": "Erasing Concepts from Diffusion Models",
+    "venue": "ICCV 2023",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2303.07345"
+  },
+  "shan2023glaze": {
+    "authors": "Shawn Shan et al.",
+    "year": 2023,
+    "title": "Glaze: Protecting Artists from Style Mimicry by Text-to-Image Models",
+    "venue": "USENIX Security 2023",
+    "group": "advanced",
+    "verified": true,
+    "arxiv": "2302.04222"
+  },
+  "goodfellow2020cacm": {
+    "authors": "Ian Goodfellow et al.",
+    "year": 2020,
+    "title": "Generative adversarial networks",
+    "venue": "Communications of the ACM, 63(11), 139–144",
+    "group": "survey",
+    "verified": true,
+    "doi": "10.1145/3422622"
+  },
+  "kingma2019fnt": {
+    "authors": "Diederik P. Kingma and Max Welling",
+    "year": 2019,
+    "title": "An Introduction to Variational Autoencoders",
+    "venue": "Foundations and Trends in Machine Learning, 12(4), 307–392",
+    "group": "survey",
+    "verified": true,
+    "doi": "10.1561/2200000056",
+    "arxiv": "1906.02691"
+  },
+  "croitoru2023": {
+    "authors": "Florinel-Alin Croitoru et al.",
+    "year": 2023,
+    "title": "Diffusion Models in Vision: A Survey",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 45(9), 10850–10869",
+    "group": "survey",
+    "verified": true,
+    "doi": "10.1109/TPAMI.2023.3261988",
+    "arxiv": "2209.04747"
+  },
+  "yang2023csur": {
+    "authors": "Ling Yang et al.",
+    "year": 2023,
+    "title": "Diffusion Models: A Comprehensive Survey of Methods and Applications",
+    "venue": "ACM Computing Surveys, 56(4), 1–39",
+    "group": "survey",
+    "verified": true,
+    "doi": "10.1145/3626235",
+    "arxiv": "2209.00796"
+  },
+  "cao2024tkde": {
+    "authors": "Hanqun Cao et al.",
+    "year": 2024,
+    "title": "A Survey on Generative Diffusion Models",
+    "venue": "IEEE Transactions on Knowledge and Data Engineering, 36(7), 2814–2830",
+    "group": "survey",
+    "verified": true,
+    "doi": "10.1109/TKDE.2024.3361474",
+    "arxiv": "2209.02646"
+  },
+  "xing2024csur": {
+    "authors": "Zhen Xing et al.",
+    "year": 2024,
+    "title": "A Survey on Video Diffusion Models",
+    "venue": "ACM Computing Surveys, 57(2), 1–42",
+    "group": "survey",
+    "verified": true,
+    "doi": "10.1145/3696415",
+    "arxiv": "2310.10647"
+  }
+}
