@@ -19,7 +19,7 @@ Flattening all $K$ codebooks into a single sequence quadruples sequence length; 
 
 - Sequence length remains just $50\text{ steps/second}$ (not $200$), while finer codebooks at frame $t$ still condition causally on coarser codebooks from the same frame!
 
-**Worked example.** Generating a $30\text{ s}$ stereo track at $50\text{ Hz}$ with $K = 4$ codebooks requires $30 \cdot 50 = 1{,}500$ sequential steps with the delay pattern (plus $3$ flush steps) instead of $30 \cdot 50 \cdot 4 = 6{,}000$ steps when flattened — a **$4\times$ speedup** and **$16\times$ reduction** in quadratic attention cost.
+**Worked example.** Generating a $30\text{ s}$ mono track at $50\text{ Hz}$ with $K = 4$ codebooks requires $30 \cdot 50 = 1{,}500$ sequential steps with the delay pattern (plus $3$ flush steps) instead of $30 \cdot 50 \cdot 4 = 6{,}000$ steps when flattened — a **$4\times$ speedup** and **$16\times$ reduction** in quadratic attention cost.
 
 ## Unified multimodal generation: Transfusion
 
